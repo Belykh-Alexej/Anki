@@ -1,0 +1,317 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "936e8c0a-ef40-11f0-8eda-68172943f5f2",
+    "deck_config_uuid": "936e947e-ef40-11f0-9977-68172943f5f2",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "936e947e-ef40-11f0-9977-68172943f5f2",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "По умолчанию",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [
+        "-orQLSPJKTY.jpg",
+        "11988477_dfb335c9f6c17bf996aaf2cff0c06b60.jpg",
+        "1900x1900-000000-80-0-0.jpg",
+        "35-13.jpg",
+        "590.png",
+        "8asAL9fpQybk1u_8ahzvPW9eKqZ186-HOM-C9mQXQ-bdv0rluO4qvdciVKmIxvpOvPg1rjwhkLPUOakfre22Zk8knx83.jpg",
+        "IMG_8552.jpg",
+        "demotivatorium_ru_novij_chelovekpauk_10168.jpg",
+        "depositphotos_11149760-stock-photo-the-questions.jpg",
+        "imagetext_ru_36281.jpg",
+        "pronunciation_de_antwort.mp3",
+        "pronunciation_de_bleiben.mp3",
+        "pronunciation_de_die_seite,_die_seiten.mp3",
+        "pronunciation_de_fragezeichen.mp3",
+        "pronunciation_de_gestern.mp3",
+        "pronunciation_de_konjugation.mp3",
+        "pronunciation_de_punkt.mp3",
+        "pronunciation_de_satz.mp3",
+        "pronunciation_de_vorgestern.mp3",
+        "pronunciation_de_würstchen.mp3",
+        "pronunciation_de_zum_beispiel.mp3",
+        "pronunciation_de_übermorgen.mp3",
+        "pronunciation_sv_pronomen.mp3",
+        "spryazhenie_slabych_glagolov_v_praesens.jpg",
+        "точка-G4.webp"
+    ],
+    "name": "Слова из лекций",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    line-height: 1.5;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -5594368930098219839,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 354407220211823378,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Простая",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 6394672928323025947,
+                    "name": "Карточка 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "die Konjugation <br>[sound:pronunciation_de_konjugation.mp3]",
+                "Спряжение <br><img alt=\"Немецкие глаголы в таблицах - Немецкий язык онлайн - Start Deutsch\" src=\"spryazhenie_slabych_glagolov_v_praesens.jpg\"><br>🧠 Суть:<br>(Спряжение — это изменение глагола по лицам и числам.)"
+            ],
+            "guid": "7[kVo*7V~",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Der Punkt <br>[sound:pronunciation_de_punkt.mp3]",
+                "Точка, пункт, балл.<br><img alt=\"Увеличение точки G - Клиника Золотое Правило\" src=\"точка-G4.webp\"><br>🧠 Суть:<br>Грамматика: знак препинания.<br>Спорт/Учеба: очки или оценки.<br>Место: точка на карте или пункт плана."
+            ],
+            "guid": "jKEFOk^29f",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "das Fragezeichen <br>[sound:pronunciation_de_fragezeichen.mp3]",
+                "Вопросительный знак.<br><img alt=\"Кто придумал выражение: &quot;Гавно вопрос&quot; ? - zhora_2201 | Ответы Mail\" src=\"11988477_dfb335c9f6c17bf996aaf2cff0c06b60.jpg\"><br>​🧠 Суть:<br>Состоит из Frage (вопрос) и Zeichen (знак)."
+            ],
+            "guid": "y}K@%e0:I/",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "das Würstchen <br>[sound:pronunciation_de_würstchen.mp3]",
+                "Сосиска, колбаска<br><img alt=\"All Bangers No Trash - Frenchy &amp; The Talent | Deezer\" src=\"1900x1900-000000-80-0-0.jpg\">"
+            ],
+            "guid": "qp@~10WVB3",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "das Pronomen<br>[sound:pronunciation_sv_pronomen.mp3] ",
+                "Местоимение<br><img src=\"35-13.jpg\">"
+            ],
+            "guid": "LPu,GV6Zc5",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "die Seite / die Seiten <br>[sound:pronunciation_de_die_seite,_die_seiten.mp3]",
+                "Страница, сторона / Страницы, стороны<br><img alt=\"Der Unterschied zwischen Blatt und Seiten - dierotationsdrucker\" src=\"IMG_8552.jpg\"><br>🧠 Суть:<br>Множественное число от die Seite.<br>В книге: страницы.<br>В геометрии или споре: стороны.<br>В интернете: веб-страницы (Webseiten)."
+            ],
+            "guid": "gphVZH[qbw",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "der Satz <br>[sound:pronunciation_de_satz.mp3]",
+                "Предложение (в тексте)"
+            ],
+            "guid": "vHhZCETC^%",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "die Antwort <br>[sound:pronunciation_de_antwort.mp3]",
+                "Ответ<br><img alt=\"Скачать картинки Вопросы и ответы, стоковые фото Вопросы и ответы в хорошем  качестве | DepositPhotos\" src=\"depositphotos_11149760-stock-photo-the-questions.jpg\">"
+            ],
+            "guid": "Fx`4@YB4mO",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "übermorgen <br>[sound:pronunciation_de_übermorgen.mp3]",
+                "послезавтра<br><img alt=\"Послезавтра (2004) — Видео от Лучшее В Сети (ЛВС) | ВКонтакте\" src=\"-orQLSPJKTY.jpg\">"
+            ],
+            "guid": "C_M*y5=t4[",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "gestern<br>[sound:pronunciation_de_gestern.mp3]",
+                "вчера <br><img alt=\"Котоматрица: Зачем же я вчера БУХАЛ\" src=\"8asAL9fpQybk1u_8ahzvPW9eKqZ186-HOM-C9mQXQ-bdv0rluO4qvdciVKmIxvpOvPg1rjwhkLPUOakfre22Zk8knx83.jpg\">"
+            ],
+            "guid": "CwKi~UotcN",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "vorgestern <br>[sound:pronunciation_de_vorgestern.mp3]",
+                "позавчера <br><img alt=\"ПозАвчера» или «позОвчера» — как правильно пишется? | Мел\" src=\"590.png\">"
+            ],
+            "guid": "QNR%qBOn5a",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "zum Beispiel <br>[sound:pronunciation_de_zum_beispiel.mp3]",
+                "Например<br><img alt=\"Демотиватор НОВЫЙ ЧЕЛОВЕК-ПАУК напримэр\" src=\"demotivatorium_ru_novij_chelovekpauk_10168.jpg\"><br>"
+            ],
+            "guid": "yir;{EW%bo",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bleiben <br>[sound:pronunciation_de_bleiben.mp3]",
+                "Оставаться <br><img alt=\"Картинки с надписями. Счастливо оставаться..\" src=\"imagetext_ru_36281.jpg\"><br><br>🧠 Суть:<br>Означает нахождение в том же месте или состоянии. В прошедшем времени (Perfekt) используется со вспомогательным глаголом sein:<br>Ich bin geblieben."
+            ],
+            "guid": "lFn%*LN,[Y",
+            "note_model_uuid": "936f33cd-ef40-11f0-9bc2-68172943f5f2",
+            "tags": []
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
